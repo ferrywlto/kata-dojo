@@ -1,5 +1,7 @@
 public class Q4116_AssignUmbrellaOnRainyDays
 {
+    // TC: O(n)
+    // SC: O(1)
     public string[] AssignUmbrella(int[] rain)
     {
         var result = new string[rain.Length];
